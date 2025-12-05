@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/white.min.css">
+
+  <!-- Syntax highlighting theme -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/default.min.css">
+</head>
+
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Title Slide -->
+    <section data-markdown>
+      <textarea data-template>
+# Quarterly Earnings Report  
+### Technical Consultant Presentation  
+
+**Prepared by:**  
+**25f1001910@ds.study.iitm.ac.in**
+      </textarea>
+    </section>
+
+    <!-- Agenda -->
+    <section data-markdown>
+      <textarea data-template>
+## Agenda
+- Financial Summary  
+- Interactive Charts  
+- Code Demonstration  
+- Equations  
+- Notes  
+      </textarea>
+    </section>
+
+    <!-- Code Example WITH syntax highlighting -->
+    <section>
+      <h2>JavaScript Example</h2>
+
+      <pre><code class="language-js">
+function revenueGrowth(previous, current) {
+    return ((current - previous) / previous) * 100;
+}
+
+console.log(revenueGrowth(50000, 65000));
+      </code></pre>
+
+      <p>This block now has proper syntax highlighting.</p>
+    </section>
+
+    <!-- Python Example -->
+    <section>
+      <h2>Python Financial Model</h2>
+
+      <pre><code class="language-python">
+def net_profit(revenue, expenses):
+    return revenue - expenses
+
+print(net_profit(85000, 46000))
+      </code></pre>
+    </section>
+
+    <!-- Math Example -->
+    <section data-markdown>
+      <textarea data-template>
+## Profit Equation  
+
+\[
+\text{Profit} = \text{Revenue} - \text{Expenses}
+\]
+      </textarea>
+    </section>
+
+    <!-- Notes Slide -->
+    <section data-markdown>
+      <textarea data-template>
+## Stakeholder Notes  
+- Q2 revenue improved  
+- Operating margin increased  
+- Expenses reduced due to automation  
+      </textarea>
+    </section>
+
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+<script>
+Reveal.initialize({
+    hash: true,
+    plugins: []
+});
+
+// activate syntax highlighting
+hljs.highlightAll();
+</script>
+
+</body>
+</html>
